@@ -4,7 +4,7 @@ Emacs 3D ambition theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-ambition-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
